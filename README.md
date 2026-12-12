@@ -1,8 +1,8 @@
 # Lumen Labyrinth
 
-![make.fun](https://make.fun/badges/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badges/best-maze-game-20261212-1200/rank.svg?owner=dita-nih&repo=best-maze-game)
-![reward](https://make.fun/badges/best-maze-game-20261212-1200/reward.svg?owner=dita-nih&repo=best-maze-game)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/dita-nih/best-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/dita-nih/best-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A maze game about carrying light through the dark. You are the Lantern
 Keeper: each labyrinth hides a **golden key**, a locked **exit portal**,
